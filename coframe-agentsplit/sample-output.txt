@@ -1,0 +1,16 @@
+agentsplit report for demo_sessions.csv: 7600 sessions
+
+Traffic mix by variant
+  human            A:  2989   B:  3011
+  declared_agent   A:   181   B:   719
+  suspected_agent  A:   168   B:   532
+
+All traffic (what a standard dashboard shows)
+  A:  194 /  3338 sessions converted  (5.81%)
+  B:  231 /  4262 sessions converted  (5.42%)
+  B vs A lift: -6.7%   p = 0.461   -> not significant
+
+Humans only
+  A:  159 /  2989 sessions converted  (5.32%)
+  B:  118 /  3011 sessions converted  (3.92%)
+  B vs A lift: -26.3%   p = 0.010   -> significant
